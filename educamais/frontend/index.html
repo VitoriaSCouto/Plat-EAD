@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Educa+ | Plataforma EAD</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="loginView" class="login-page">
+    <div class="login-art">
+      <div class="brand brand-light"><span class="brand-mark">E+</span> educa<span>+</span></div>
+      <div class="art-copy">
+        <span class="eyebrow">APRENDA NO SEU RITMO</span>
+        <h1>Conhecimento que transforma o seu futuro.</h1>
+        <p>Um espaço para aprender, ensinar e evoluir todos os dias.</p>
+        <div class="art-stat"><strong>+</strong><span>Seu próximo passo começa aqui.</span></div>
+      </div>
+      <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+      <div class="art-card"><span>✦</span><div><b>Continue aprendendo</b><small>Pequenos passos, grandes conquistas.</small></div></div>
+    </div>
+    <div class="login-side">
+      <div class="login-box">
+        <div class="brand brand-dark"><span class="brand-mark">E+</span> educa<span>+</span></div>
+        <div class="login-heading"><span class="eyebrow">BEM-VINDO DE VOLTA</span><h2>Acesse sua conta</h2><p>Entre para continuar sua jornada de aprendizado.</p></div>
+        <form id="loginForm">
+          <label>E-mail<input id="email" type="email" placeholder="seuemail@exemplo.com" required></label>
+          <label>Senha<input id="senha" type="password" placeholder="Digite sua senha" required></label>
+          <button class="btn-primary full" type="submit">Entrar na plataforma <span>→</span></button>
+          <p id="loginError" class="error"></p>
+        </form>
+        <div class="login-divider"><span>ou</span></div>
+        <button id="showRegister" class="btn-outline full">Criar uma conta</button>
+        <div class="demo-access"><b>Acesso para demonstração</b><span>Aluno: aluno@educamais.com / 123456</span><span>Professor: professor@educamais.com / 123456</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="appView" class="app hidden">
+    <aside class="sidebar">
+      <div class="brand brand-dark"><span class="brand-mark">E+</span> educa<span>+</span></div>
+      <div class="side-label">MENU PRINCIPAL</div>
+      <nav>
+        <button class="nav-item active" data-page="dashboard"><span>▦</span> Visão geral</button>
+        <button class="nav-item" data-page="courses"><span>▤</span> Cursos</button>
+        <button class="nav-item student-only" data-page="mycourses"><span>◷</span> Minhas aulas</button>
+        <button class="nav-item teacher-only" data-page="manage"><span>＋</span> Gerenciar cursos</button>
+      </nav>
+      <div class="sidebar-bottom"><div class="help-card"><span>✦</span><b>Continue evoluindo!</b><p>Seu futuro é construído com cada novo aprendizado.</p></div><button id="logout" class="logout"><span>↪</span> Sair da conta</button></div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><div><span class="eyebrow" id="dateLabel">SUA ÁREA DE APRENDIZADO</span><h2 id="pageTitle">Visão geral</h2></div><div class="profile"><div class="notification">♧</div><div class="avatar" id="avatar">A</div><div><b id="userName">Aluno</b><small id="userRole">Estudante</small></div></div></header>
+      <section id="content" class="content"></section>
+    </main>
+  </div>
+  <div id="modal" class="modal hidden"><div class="modal-card"><button class="modal-close" id="closeModal">×</button><div id="modalContent"></div></div></div>
+  <script src="app.js"></script>
+</body>
+</html>
